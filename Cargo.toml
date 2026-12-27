@@ -16,6 +16,10 @@ name = "sigmaos_spreadsheet_lib"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
+[[bin]]
+name = "sigmaos-spreadsheet"
+path = "src/main.rs"
+
 [dependencies]
 thiserror = "1.0"
 log = "0.4"

@@ -1,17 +1,17 @@
 [component]
 name = "SigmaOS-spreadsheet"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "CSV spreadsheet engine with formulas"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["spreadsheet-engine", "csv-parser", "formula-evaluator", "sigmaos-spreadsheet"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "17 tests (11 unit + 6 integration); clippy -D warnings clean; fmt clean; CLI e2e verified (load/save/eval/set/stats/errors/demo)"
+next_milestone = "XLSX/ODS interop, comparison operators, GUI frontend"
