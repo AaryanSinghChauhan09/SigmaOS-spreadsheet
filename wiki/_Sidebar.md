@@ -1,6 +1,7 @@
 ## SigmaOS-spreadsheet
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-spreadsheet — Development Plan
 - [spreadsheet_Wiki](spreadsheet_Wiki.md) — SigmaOS-spreadsheet Component Wiki
 
 ## Fleet
