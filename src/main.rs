@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! SigmaOS-spreadsheet — CLI entry point.
 //!
 //! Commands:
